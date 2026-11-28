@@ -53,7 +53,7 @@
 </div>
 <div aria-hidden="true" class="hero-scroll"><div class="hero-scroll-line"></div><span>Scroll</span></div>
 </section>
-<div class="stats-bar reveal"><div class="stat"><span class="stat-num" data-target="11">0</span><span class="stat-label">Deployed Projects</span></div><div class="stat"><span class="stat-num" data-target="6" data-suffix="+">0</span><span class="stat-label">Client Projects</span></div><div class="stat"><span class="stat-num" data-target="7">0</span><span class="stat-label">Verified Credentials</span></div><div class="stat"><span class="stat-num" data-target="40" data-suffix="+">0</span><span class="stat-label">Technologies</span></div></div>
+<div class="stats-bar reveal"><div class="stat"><span class="stat-num" data-target="10">0</span><span class="stat-label">Deployed Projects</span></div><div class="stat"><span class="stat-num" data-suffix="+" data-target="6">0</span><span class="stat-label">Client Projects</span></div><div class="stat"><span class="stat-num" data-target="7">0</span><span class="stat-label">Verified Credentials</span></div><div class="stat"><span class="stat-num" data-suffix="+" data-target="40">0</span><span class="stat-label">Technologies</span></div></div>
 <section id="about">
 <div class="about-grid">
 <div class="reveal-left">
@@ -104,24 +104,16 @@
 <div class="skill-group reveal"><div class="skill-group-title">Soft Skills</div><div class="skill-tags"><span class="skill-tag">Communication</span><span class="skill-tag">Teamwork</span><span class="skill-tag">Problem Solving</span><span class="skill-tag">Adaptability</span><span class="skill-tag">Time Management</span><span class="skill-tag">Attention to Detail</span><span class="skill-tag">Continuous Learning</span><span class="skill-tag">Agile Collaboration</span></div></div></div>
 </section>
 <section id="projects">
-<div class="section-header reveal"><div class="section-tag">Selected Work</div><h2 class="section-title">Deployed projects<br/><em>with clear outcomes.</em></h2></div>
-<div class="projects-grid"><article class="project-card major-project reveal">
-<span class="project-status status-live">Full-Stack</span>
-<div class="project-number">01</div>
-<span class="project-tag">Library Management</span>
-<h3 class="project-title">SAMS Library Management System</h3>
-<p class="project-desc">A multi-branch library system for Sadat Academy covering catalog and copy inventory, reservations, borrowing and returns, visits, and management analytics.</p>
-<div class="project-details">
-<p><strong>Roles:</strong> Student, Librarian, and Management workflows with role-based access.</p>
-<p><strong>Engineering:</strong> Relational schema managed with Prisma and Docker Compose; API checks with Vitest and Supertest.</p>
-<p><strong>Status:</strong> Built during university practical training — development is ongoing.</p>
-</div>
-<div class="project-stack"><span class="project-tech">React</span><span class="project-tech">TypeScript</span><span class="project-tech">Node.js</span><span class="project-tech">Express</span><span class="project-tech">PostgreSQL</span><span class="project-tech">Prisma</span><span class="project-tech">Docker</span><span class="project-tech">Vitest</span></div>
-<div class="project-links"><a class="project-link" href="https://sams-library.vercel.app/" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo <i class="fas fa-arrow-right"></i></a><a class="project-link" href="https://github.com/Youssef-I-Ahmed/SAMS-Library-Management-System" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a></div>
-</article>
+<div class="section-header reveal"><div class="section-tag">Selected Work</div><h2 class="section-title">Selected projects<br/><em>with clear outcomes.</em></h2></div>
+<div class="projects-grid">
+
+
+
+
+
 <article class="project-card reveal">
 <span class="project-status status-live">Full-Stack</span>
-<div class="project-number">02</div>
+<div class="project-number">01</div>
 <span class="project-tag">Travel Marketplace</span>
 <h3 class="project-title">NEFRU — Egypt Travel Experiences Marketplace</h3>
 <p class="project-desc">A marketplace connecting tourists with verified local guides across Egypt.</p>
@@ -132,10 +124,36 @@
 </div>
 <div class="project-stack"><span class="project-tech">React</span><span class="project-tech">Node.js</span><span class="project-tech">Express</span><span class="project-tech">MongoDB</span><span class="project-tech">Paymob</span></div>
 <div class="project-links"><a class="project-link" href="https://nefru-renhancement.vercel.app/" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo <i class="fas fa-arrow-right"></i></a><a class="project-link" href="https://github.com/Youssef-I-Ahmed/Nefru-Renhancement" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a></div>
-</article>
-<article class="project-card major-project reveal">
+</article><article class="project-card major-project reveal">
+<span class="project-status status-live">Backend · AI</span>
+<div class="project-number">02</div>
+<span class="project-tag">Healthcare · Clinical Decision Support</span>
+<h3 class="project-title">THABAT — Parkinson’s Clinical Decision Support System</h3>
+<p class="project-desc">A clinical decision-support tool that helps physicians assess Parkinson’s risk from spiral drawings, voice recordings, and 3D DaTSCAN brain scans.</p>
+<div class="project-details">
+<p><strong>Backend:</strong> FastAPI API serving three ML models (Keras spiral model, voice ensemble, PyTorch 3D ResNet) with physician-scoped patient records and immutable, versioned diagnostic reports.</p>
+<p><strong>Security:</strong> JWT authentication with Argon2 password hashing, Pydantic validation, and strict upload checks for file type, size, image decoding, audio readability, and NIfTI shape.</p>
+<p><strong>Engineering:</strong> 14 REST endpoints with OpenAPI/Swagger docs, health and model-status checks, an atomic first assessment, and a pytest suite that runs real inference for every model.</p>
+<p><strong>Status:</strong> Not yet deployed — the ML models exceed free hosting limits; runs locally.</p>
+</div>
+<div class="project-stack"><span class="project-tech">Python</span><span class="project-tech">FastAPI</span><span class="project-tech">SQLAlchemy</span><span class="project-tech">SQLite</span><span class="project-tech">PyTorch</span><span class="project-tech">Keras</span><span class="project-tech">pytest</span><span class="project-tech">React</span></div>
+<div class="project-links"><a class="project-link" href="https://github.com/Youssef-I-Ahmed/TokaAnalysis_Project" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a></div>
+</article><article class="project-card major-project reveal">
 <span class="project-status status-live">Full-Stack</span>
 <div class="project-number">03</div>
+<span class="project-tag">Library Management</span>
+<h3 class="project-title">SAMS Library Management System</h3>
+<p class="project-desc">A multi-branch library system for Sadat Academy covering catalog and copy inventory, reservations, borrowing and returns, visits, and management analytics.</p>
+<div class="project-details">
+<p><strong>Roles:</strong> Student, Librarian, and Management workflows with role-based access.</p>
+<p><strong>Engineering:</strong> Relational schema managed with Prisma and Docker Compose; API checks with Vitest and Supertest.</p>
+<p><strong>Status:</strong> Built during university practical training — development is ongoing.</p>
+</div>
+<div class="project-stack"><span class="project-tech">React</span><span class="project-tech">TypeScript</span><span class="project-tech">Node.js</span><span class="project-tech">Express</span><span class="project-tech">PostgreSQL</span><span class="project-tech">Prisma</span><span class="project-tech">Docker</span><span class="project-tech">Vitest</span></div>
+<div class="project-links"><a class="project-link" href="https://github.com/Youssef-I-Ahmed/SAMS-Library-Management-System" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a></div>
+</article><article class="project-card major-project reveal">
+<span class="project-status status-live">Full-Stack</span>
+<div class="project-number">04</div>
 <span class="project-tag">Real Estate Leads</span>
 <h3 class="project-title">Investor Jinni — Real Estate Lead Marketplace</h3>
 <p class="project-desc">A working pay-per-lead marketplace connecting real estate investors with qualified, exclusive seller leads.</p>
@@ -146,10 +164,9 @@
 </div>
 <div class="project-stack"><span class="project-tech">React</span><span class="project-tech">Vite</span><span class="project-tech">Tailwind CSS</span><span class="project-tech">Supabase</span><span class="project-tech">Stripe</span></div>
 <div class="project-links"><a class="project-link" href="https://investorjinni.com/" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Live Site <i class="fas fa-arrow-right"></i></a><a class="project-link" href="https://github.com/Youssef-I-Ahmed/InvestorJinni" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub (rebuild) <i class="fas fa-arrow-right"></i></a></div>
-</article>
-<article class="project-card reveal">
+</article><article class="project-card reveal">
 <span class="project-status status-live">Full-Stack</span>
-<div class="project-number">04</div>
+<div class="project-number">05</div>
 <span class="project-tag">Restaurant Management</span>
 <h3 class="project-title">Kitchy — Restaurant Management System</h3>
 <p class="project-desc">A full-stack restaurant platform with authentication and role-based workflows for daily operations.</p>
@@ -159,10 +176,9 @@
 </div>
 <div class="project-stack"><span class="project-tech">React</span><span class="project-tech">Node.js</span><span class="project-tech">Express</span><span class="project-tech">MongoDB</span><span class="project-tech">JWT</span><span class="project-tech">RBAC</span></div>
 <div class="project-links"><a class="project-link" href="https://kitchy-beryl.vercel.app/" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo <i class="fas fa-arrow-right"></i></a><a class="project-link" href="https://github.com/Youssef-I-Ahmed/Kitchy-restaurant-management-system-" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a></div>
-</article>
-<article class="project-card reveal">
+</article><article class="project-card reveal">
 <span class="project-status status-live">Frontend</span>
-<div class="project-number">05</div>
+<div class="project-number">06</div>
 <span class="project-tag">Business Services</span>
 <h3 class="project-title">Streamlinerz — Business Services Website</h3>
 <p class="project-desc">A responsive company website for a business services provider.</p>
@@ -171,10 +187,9 @@
 </div>
 <div class="project-stack"><span class="project-tech">React</span><span class="project-tech">Vite</span><span class="project-tech">Tailwind CSS</span><span class="project-tech">React Router</span><span class="project-tech">Framer Motion</span></div>
 <div class="project-links"><a class="project-link" href="https://streamlinerz.com/" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Live Site <i class="fas fa-arrow-right"></i></a><a class="project-link" href="https://github.com/Youssef-I-Ahmed/Streamlinerz" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub (rebuild) <i class="fas fa-arrow-right"></i></a></div>
-</article>
-<article class="project-card reveal">
+</article><article class="project-card reveal">
 <span class="project-status status-live">Frontend</span>
-<div class="project-number">06</div>
+<div class="project-number">07</div>
 <span class="project-tag">B2B Platform</span>
 <h3 class="project-title">Polytopia — Plastic Industry B2B Platform</h3>
 <p class="project-desc">A multilingual, responsive B2B interface for a plastic recycling and polymer company.</p>
@@ -183,10 +198,9 @@
 </div>
 <div class="project-stack"><span class="project-tech">React</span><span class="project-tech">Vite</span><span class="project-tech">Tailwind CSS</span><span class="project-tech">React Router</span><span class="project-tech">Framer Motion</span></div>
 <div class="project-links"><a class="project-link" href="https://polytopia-five.vercel.app/" rel="noopener noreferrer" target="_blank"><i class="fas fa-external-link-alt"></i> Live Site <i class="fas fa-arrow-right"></i></a><a class="project-link" href="https://github.com/Youssef-I-Ahmed/Polytopia" rel="noopener noreferrer" target="_blank"><i class="fab fa-github"></i> GitHub <i class="fas fa-arrow-right"></i></a></div>
-</article>
-<article class="project-card reveal">
+</article><article class="project-card reveal">
 <span class="project-status status-live">Frontend</span>
-<div class="project-number">07</div>
+<div class="project-number">08</div>
 <span class="project-tag">Software Company</span>
 <h3 class="project-title">Aether — Software Services Website</h3>
 <p class="project-desc">A bilingual software company website presenting services, business solutions, and portfolio projects.</p>
@@ -199,7 +213,7 @@
 <div class="section-header more-projects-header reveal"><div class="section-tag">More Projects</div><h3 class="more-projects-title">APIs, team builds, and data science work.</h3></div>
 <div class="projects-grid more-projects-grid"><article class="project-card reveal">
 <span class="project-status status-live">Backend</span>
-<div class="project-number">08</div>
+<div class="project-number">09</div>
 <span class="project-tag">E-commerce API</span>
 <h3 class="project-title">Micro-Electronics — E-commerce Backend API</h3>
 <p class="project-desc">A REST API with authentication, products, cart, and role-based authorization.</p>
@@ -208,7 +222,7 @@
 </article>
 <article class="project-card reveal">
 <span class="project-status status-live">Full-Stack</span>
-<div class="project-number">09</div>
+<div class="project-number">10</div>
 <span class="project-tag">Event Platform</span>
 <h3 class="project-title">EventPro — Event Management Platform</h3>
 <p class="project-desc">Started as a Digilians team project, which I took over and completed on my own: event discovery, ticket booking with one-ticket-per-user rules, favourites, and an admin dashboard for events and venues.</p>
@@ -217,7 +231,7 @@
 </article>
 <article class="project-card reveal">
 <span class="project-status status-live">Full-Stack</span>
-<div class="project-number">10</div>
+<div class="project-number">11</div>
 <span class="project-tag">Team Project</span>
 <h3 class="project-title">Benyan — MERN Web Application</h3>
 <p class="project-desc">A responsive full-stack application with connected frontend and backend workflows.</p>
@@ -226,7 +240,7 @@
 </article>
 <article class="project-card reveal">
 <span class="project-status status-live">Machine Learning</span>
-<div class="project-number">11</div>
+<div class="project-number">12</div>
 <span class="project-tag">Predictive Web App</span>
 <h3 class="project-title">BRFSS Diabetes Risk Prediction</h3>
 <p class="project-desc">End-to-end ML pipeline on CDC BRFSS 2024 data, from preprocessing and model evaluation to a deployed Streamlit app.</p>
@@ -235,7 +249,7 @@
 </article>
 <article class="project-card reveal">
 <span class="project-status status-live">Data Science</span>
-<div class="project-number">12</div>
+<div class="project-number">13</div>
 <span class="project-tag">Customer Insights</span>
 <h3 class="project-title">Starbucks Customer Behavior Analysis</h3>
 <p class="project-desc">Exploratory analysis and an interactive dashboard on customer segments and offer-response behavior.</p>
