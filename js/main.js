@@ -11,6 +11,7 @@ document.querySelectorAll(".reveal,.reveal-left,.reveal-right").forEach((el) => 
 
 // Counter animation
 function animateCounter(el, target) {
+  const suffix = el.dataset.suffix || "";
   let current = 0;
   const step = Math.max(target / 45, 1);
   const timer = setInterval(() => {
@@ -19,7 +20,7 @@ function animateCounter(el, target) {
       current = target;
       clearInterval(timer);
     }
-    el.textContent = Math.floor(current) + (target >= 20 ? "+" : "");
+    el.textContent = Math.floor(current) + suffix;
   }, 28);
 }
 
